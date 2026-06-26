@@ -1,0 +1,6 @@
+{
+  "name": "Dinas Sosial Halmahera Timur",
+  "description": "Sistem Informasi Manajemen Pelayanan Kesejahteraan Sosial (PPKS) Terpadu Dinas Sosial & Pemerintah Desa Kabupaten Halmahera Timur",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
